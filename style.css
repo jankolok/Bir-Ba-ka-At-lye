@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf2;
+    color: #444;
+    text-align: center;
+}
+h1 {
+    color: #d35400;
+    font-size: 45px;
+}
+
+h2 {
+    color: #2980b9;
+    font-size: 30px;
+}
+
+a {
+    display: inline-block;
+    background-color: #3498db;
+    color: white;
+    padding: 15px 25px;
+    margin: 10px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-size: 18px;
+}.kapak {
+    background-color: #f9d976;
+    padding: 60px 20px;
+    border-radius: 25px;
+    margin: 20px;
+}
+
+.kapak h1 {
+    font-size: 50px;
+    color: #2c3e50;
+}
+
+.kapak p {
+    font-size: 20px;
+    color: #444;
+}.galeri {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.galeri img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+}.kart {
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.kart h3 {
+    color: #e67e22;
+    font-size: 24px;
+}
+
+.kart p {
+    font-size: 18px;
+    color: #555;
+}.buton {
+    display: inline-block;
+    background-color: #e67e22;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 20px;
+    font-size: 18px;
+}
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 35px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    a {
+        display: block;
+        margin: 10px 20px;
+    }
+
+    .kart {
+        margin: 15px 10px;
+    }
+
+    .kapak {
+        padding: 40px 15px;
+    }
+
+}
